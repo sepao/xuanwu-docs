@@ -1,4 +1,4 @@
-# 玄武文档站点
+# 玄武文档站点 ❌ 此仓库已停止维护，请移步 ✅ TsingmaoAI/xuanwu-cli-doc”。
 
 基于 VitePress 构建的玄武官方文档。
 
